@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/header.gif" alt="davy.dev, desenvolvedor full-stack" width="100%"></p>
+<p align="center"><img src="./assets/header.gif" alt="Davy, desenvolvedor full-stack" width="100%"></p>
 
 <p align="center"><a href="https://linkedin.com/in/davyandrade-dev"><img src="./assets/linkedin.png" alt="LinkedIn" width="132"></a></p>
 
